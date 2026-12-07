@@ -1,0 +1,24 @@
+{
+  "Revision": "rebaked-christmas-20261030",
+  "PlunderX2Weight": 9000,
+  "PlunderX10Weight": 900,
+  "PlunderX100Weight": 100,
+  "InvasionBasisPoints": 10000,
+  "SlushBasisPoints": 500,
+  "FullDurationSeconds": 10800,
+  "MinimumFullDurationYMoney": 300,
+  "MaximumFullDurationYMoney": 900,
+  "FullDurationExperiencePerMember": 600,
+  "FullDurationBonusItemBasisPoints": 5000,
+  "BonusItems": [
+    { "ItemId": 20501, "Count": 1, "Weight": 2400 },
+    { "ItemId": 20502, "Count": 1, "Weight": 2500 },
+    { "ItemId": 20503, "Count": 1, "Weight": 2000 },
+    { "ItemId": 20504, "Count": 1, "Weight": 1000 },
+    { "ItemId": 20505, "Count": 1, "Weight": 500 },
+    { "ItemId": 25010, "Count": 1, "Weight": 900 },
+    { "ItemId": 25007, "Count": 1, "Weight": 500 },
+    { "ItemId": 20703, "Count": 1, "Weight": 150 },
+    { "ItemId": 27019, "Count": 1, "Weight": 50 }
+  ]
+}
