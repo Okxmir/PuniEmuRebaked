@@ -1,0 +1,88 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ServerGarbageCollection>true</ServerGarbageCollection>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <RuntimeHostConfigurationOption Include="System.GC.HeapCount" Value="2" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Npgsql" Version="10.0.3" />
+    <PackageReference Include="Supabase" Version="1.1.1" />
+    <PackageReference Include="System.IO.Hashing" Version="8.0.0" />
+  </ItemGroup>
+    
+	<ItemGroup>
+       <EmbeddedResource Include="Resources\*.txt" />
+       <EmbeddedResource Include="dataDownload/4.0.7/2026103003/e_map_ef_top_sodatsusen01.dat" LogicalName="ChristmasScramble.MapLayout" />
+       <EmbeddedResource Include="dataDownload/4.0.7/2026110101/e013_map_icon_stage_norukasoruka01.png" LogicalName="ChristmasScramble.PlunderStage" />
+       <EmbeddedResource Include="dataDownload/4.0.7/2026110101/e013_map_icon_sword_yokodori01.png" LogicalName="ChristmasScramble.PlunderLabel" />
+       <EmbeddedResource Include="dataDownload/4.0.7/2026120201/map_e_063.ez" LogicalName="ChristmasScramble.DefenseRoute" />
+       <EmbeddedResource Include="dataDownload/4.0.7/2026092701/yokai_circles_art.json" LogicalName="YoKaiCircles.art.json" />
+       <EmbeddedResource Include="dataDownload/1.0.0/20160120/all_icon_kind01_01.png" LogicalName="YoKaiCircles.tribe.1.png" />
+       <EmbeddedResource Include="dataDownload/1.0.0/20160120/all_icon_kind01_08.png" LogicalName="YoKaiCircles.tribe.8.png" />
+       <EmbeddedResource Include="../MapStudio/assets/yokai-2777000.png" LogicalName="YoKaiCircles.letsbifrenz.png" />
+       <EmbeddedResource Include="Resources\News\*.png" />
+       <EmbeddedResource Include="Resources\News\*.html" />
+       <EmbeddedResource Include="dataDownload/4.0.7/2026101901/news_32bit_support_end.png" LogicalName="Puniemu.Resources.News.news_32bit_support_end.png" />
+       <EmbeddedResource Include="dataDownload/4.0.7/2026101205/news_halloween_*.png">
+         <LogicalName>Puniemu.Resources.News.%(Filename)%(Extension)</LogicalName>
+       </EmbeddedResource>
+       <EmbeddedResource Include="dataDownload/4.0.7/2026101210/news_halloween_*.png">
+         <LogicalName>Puniemu.Resources.News.%(Filename)%(Extension)</LogicalName>
+       </EmbeddedResource>
+       <EmbeddedResource Include="dataDownload/4.0.7/2026092601/news_boss_*.png">
+         <LogicalName>Puniemu.Resources.News.%(Filename)%(Extension)</LogicalName>
+       </EmbeddedResource>
+       <EmbeddedResource Include="dataDownload/4.0.7/2026092602/news_boss_*.png">
+         <LogicalName>Puniemu.Resources.News.%(Filename)%(Extension)</LogicalName>
+       </EmbeddedResource>
+       <EmbeddedResource Include="dataDownload/4.0.7/2026092603/news_boss_*.png">
+         <LogicalName>Puniemu.Resources.News.%(Filename)%(Extension)</LogicalName>
+       </EmbeddedResource>
+       <EmbeddedResource Include="dataDownload/4.0.7/2026092608/news_boss_*.png">
+          <LogicalName>Puniemu.Resources.News.%(Filename)%(Extension)</LogicalName>
+       </EmbeddedResource>
+       <EmbeddedResource Include="Resources\GachaContents\*.png" />
+       <EmbeddedResource Include="dataDownload\help.html" LogicalName="Puniemu.DataDownload.help.html" />
+       <Content Include="dataDownload\1.0.0\2026081702\LocalizableDownload.strings">
+         <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+         <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+       </Content>
+    </ItemGroup>
+    
+	<ItemGroup>
+	  <Compile Remove="Src\Server\GameServer\Requests\GameEnd\**" />
+	  <Content Remove="Src\Server\GameServer\Requests\GameEnd\**" />
+	  <EmbeddedResource Remove="Src\Server\GameServer\Requests\GameEnd\**" />
+	  <None Remove="Src\Server\GameServer\Requests\GameEnd\**" />
+	</ItemGroup>
+    
+	<ItemGroup>
+	  <Folder Include="Database\" />
+	</ItemGroup>
+  <ProjectExtensions><VisualStudio><UserProperties /></VisualStudio></ProjectExtensions>
+
+  <ItemGroup>
+    <EmbeddedResource Remove="dataDownload/4.0.7/2026101205/news_halloween_yokai-2721000.png" />
+    <EmbeddedResource Include="dataDownload/4.0.7/2026101303/news_halloween_yokai-2721000.png" LogicalName="Puniemu.Resources.News.news_halloween_yokai-2721000.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Remove="dataDownload/4.0.7/2026101205/news_halloween_yokai-1612010.png" />
+    <EmbeddedResource Include="dataDownload/4.0.7/2026101304/news_halloween_yokai-1612010.png" LogicalName="Puniemu.Resources.News.news_halloween_yokai-1612010.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Update="Rebaked\**\*.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="Rebaked\**\*.apk" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Remove="PlayerProfiles\**\*" />
+    <Content Include="PlayerProfiles\**\*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Update="config\scramble-christmas-balance.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
