@@ -1,0 +1,1337 @@
+{
+  "schema": 1,
+  "layoutVersion": 2,
+  "projectId": "a96d716a2e634fc7846e7c0737b5fde2",
+  "name": "Clinique du Crépuscule — Intérieur",
+  "mapId": 1802,
+  "version": 2051384944,
+  "enabled": true,
+  "unlockStageId": 0,
+  "firstStageId": 1802001,
+  "stageKeys": {
+    "8ef812b112ff": 1802001,
+    "7e490471eaee": 1802002,
+    "70504e66ff26": 1802003,
+    "5478e898dd6a": 1802004,
+    "059fb59ffab1": 1802005,
+    "969177f384d0": 1802006,
+    "f5d236388382": 1802007,
+    "45dfd8ba9f78": 1802008,
+    "61860ae4d0a0": 1802009,
+    "06a16c901ecc": 1802010,
+    "cafd00cd1863": 1802011,
+    "59a936c6d4e3": 1802012,
+    "7bfe7cdf011c": 1802013,
+    "0806a63ff299": 1802014
+  },
+  "arrays": {
+    "ywp_mst_map": [
+      {
+        "attributeBitNum": 0,
+        "backGroundName": "map_m_802.ez",
+        "bgmName": "ywp_bgm_map_005.m4a",
+        "cameraName": "test",
+        "closeDt": "",
+        "dayOfWeek": "1111111",
+        "description": "Intérieur abandonné de la clinique du Dr Jobard : accueil, consultations, radiologie et bloc opératoire. Adaptation verticale créée à partir de références de gameplay ; disposition adaptée pour les niveaux.",
+        "difficulty": 0,
+        "eventId": 0,
+        "extraMapId": 0,
+        "mapId": 1802,
+        "mapName": "Clinique du Crépuscule — Intérieur",
+        "mapSubType": 2,
+        "mapType": 1,
+        "miniBackGroundName": "map_image_n802.png",
+        "needFriendPoint": 0,
+        "needYmoney": 0,
+        "needYoukaiId": 0,
+        "needYoukaiLevel": 0,
+        "nextMapId": 0,
+        "openDt": "",
+        "reverseMapId": 0,
+        "reverseMapViewInfo": "41",
+        "routeName": "map_n_802.ez",
+        "screenEffectType": 0,
+        "sort": 1802,
+        "tagName": "map_text_n802.png",
+        "textUnlock": ""
+      }
+    ],
+    "ywp_mst_stage": [
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t105b23.png",
+        "bgmFileName": "ywp_bgm_puzzle_normal.m4a",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 0,
+        "deckForbidFlags": "",
+        "enemySetId": 18020010,
+        "firstStageFlg": 1,
+        "hideStageRelationCode": "",
+        "mapId": 1802,
+        "nextStageRelationCode": "N1802001",
+        "recommendLevel": 25,
+        "stageId": 1802001,
+        "stageName": "Le seuil de la clinique",
+        "stageNo": 1,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 18020011,
+        "starGetConditionId2": 18020012,
+        "starGetConditionId3": 18020013,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t105b23.png",
+        "bgmFileName": "ywp_bgm_puzzle_normal.m4a",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 0,
+        "deckForbidFlags": "",
+        "enemySetId": 18020020,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "",
+        "mapId": 1802,
+        "nextStageRelationCode": "N1802002",
+        "recommendLevel": 27,
+        "stageId": 1802002,
+        "stageName": "Accueil désert",
+        "stageNo": 2,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 18020021,
+        "starGetConditionId2": 18020022,
+        "starGetConditionId3": 18020023,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t105b23.png",
+        "bgmFileName": "ywp_bgm_puzzle_normal.m4a",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 0,
+        "deckForbidFlags": "",
+        "enemySetId": 18020030,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "",
+        "mapId": 1802,
+        "nextStageRelationCode": "N1802003",
+        "recommendLevel": 29,
+        "stageId": 1802003,
+        "stageName": "Salle d’attente",
+        "stageNo": 3,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 18020031,
+        "starGetConditionId2": 18020032,
+        "starGetConditionId3": 18020033,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t105b23.png",
+        "bgmFileName": "ywp_bgm_puzzle_normal.m4a",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 0,
+        "deckForbidFlags": "",
+        "enemySetId": 18020040,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "",
+        "mapId": 1802,
+        "nextStageRelationCode": "N1802004",
+        "recommendLevel": 31,
+        "stageId": 1802004,
+        "stageName": "Couloir des consultations",
+        "stageNo": 4,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 18020041,
+        "starGetConditionId2": 18020042,
+        "starGetConditionId3": 18020043,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t105b23.png",
+        "bgmFileName": "ywp_bgm_puzzle_normal.m4a",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 0,
+        "deckForbidFlags": "",
+        "enemySetId": 18020050,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "H1802005",
+        "mapId": 1802,
+        "nextStageRelationCode": "N1802005",
+        "recommendLevel": 33,
+        "stageId": 1802005,
+        "stageName": "Consultation sans rendez-vous",
+        "stageNo": 5,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 18020051,
+        "starGetConditionId2": 18020052,
+        "starGetConditionId3": 18020053,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t105b23.png",
+        "bgmFileName": "ywp_bgm_puzzle_normal.m4a",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 0,
+        "deckForbidFlags": "",
+        "enemySetId": 18020060,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "",
+        "mapId": 1802,
+        "nextStageRelationCode": "N1802006",
+        "recommendLevel": 35,
+        "stageId": 1802006,
+        "stageName": "Les chambres oubliées",
+        "stageNo": 6,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 18020061,
+        "starGetConditionId2": 18020062,
+        "starGetConditionId3": 18020063,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t105b23.png",
+        "bgmFileName": "ywp_bgm_puzzle_normal.m4a",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 0,
+        "deckForbidFlags": "",
+        "enemySetId": 18020070,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "",
+        "mapId": 1802,
+        "nextStageRelationCode": "N1802007",
+        "recommendLevel": 37,
+        "stageId": 1802007,
+        "stageName": "Couloir de radiologie",
+        "stageNo": 7,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 18020071,
+        "starGetConditionId2": 18020072,
+        "starGetConditionId3": 18020073,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t105b23.png",
+        "bgmFileName": "ywp_bgm_puzzle_normal.m4a",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 0,
+        "deckForbidFlags": "",
+        "enemySetId": 18020080,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "",
+        "mapId": 1802,
+        "nextStageRelationCode": "N1802008",
+        "recommendLevel": 39,
+        "stageId": 1802008,
+        "stageName": "L’escalier condamné",
+        "stageNo": 8,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 18020081,
+        "starGetConditionId2": 18020082,
+        "starGetConditionId3": 18020083,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t105b23.png",
+        "bgmFileName": "ywp_bgm_puzzle_normal.m4a",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 0,
+        "deckForbidFlags": "",
+        "enemySetId": 18020090,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "H1802009",
+        "mapId": 1802,
+        "nextStageRelationCode": "N1802009",
+        "recommendLevel": 41,
+        "stageId": 1802009,
+        "stageName": "Bureau du directeur",
+        "stageNo": 9,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 18020091,
+        "starGetConditionId2": 18020092,
+        "starGetConditionId3": 18020093,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t105b23.png",
+        "bgmFileName": "ywp_bgm_puzzle_normal.m4a",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 0,
+        "deckForbidFlags": "",
+        "enemySetId": 18020100,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "",
+        "mapId": 1802,
+        "nextStageRelationCode": "N1802010",
+        "recommendLevel": 43,
+        "stageId": 1802010,
+        "stageName": "Avant le bloc",
+        "stageNo": 10,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 18020101,
+        "starGetConditionId2": 18020102,
+        "starGetConditionId3": 18020103,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t105b23.png",
+        "bgmFileName": "ywp_bgm_puzzle_normal.m4a",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 0,
+        "deckForbidFlags": "",
+        "enemySetId": 18020110,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "",
+        "mapId": 1802,
+        "nextStageRelationCode": "N1802011",
+        "recommendLevel": 45,
+        "stageId": 1802011,
+        "stageName": "Dernier diagnostic",
+        "stageNo": 11,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 18020111,
+        "starGetConditionId2": 18020112,
+        "starGetConditionId3": 18020113,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t105b23.png",
+        "bgmFileName": "ywp_bgm_puzzle_boss.m4a",
+        "bossFlg": 1,
+        "clearSec": 0,
+        "continueDisableFlg": 0,
+        "deckForbidFlags": "",
+        "enemySetId": 18020120,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "",
+        "mapId": 1802,
+        "nextStageRelationCode": "",
+        "recommendLevel": 47,
+        "stageId": 1802012,
+        "stageName": "Dr Jobard — Bloc opératoire",
+        "stageNo": 12,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 18020121,
+        "starGetConditionId2": 18020122,
+        "starGetConditionId3": 18020123,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t105b23.png",
+        "bgmFileName": "ywp_bgm_puzzle_normal.m4a",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 0,
+        "deckForbidFlags": "",
+        "enemySetId": 18020130,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "",
+        "mapId": 1802,
+        "nextStageRelationCode": "",
+        "recommendLevel": 42,
+        "stageId": 1802013,
+        "stageName": "Secret — Archives médicales",
+        "stageNo": 1,
+        "stageObjectType": 0,
+        "stageType": 2,
+        "starGetConditionId1": 18020131,
+        "starGetConditionId2": 18020132,
+        "starGetConditionId3": 18020133,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t105b23.png",
+        "bgmFileName": "ywp_bgm_puzzle_normal.m4a",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 0,
+        "deckForbidFlags": "",
+        "enemySetId": 18020140,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "",
+        "mapId": 1802,
+        "nextStageRelationCode": "",
+        "recommendLevel": 42,
+        "stageId": 1802014,
+        "stageName": "Secret — Réserve condamnée",
+        "stageNo": 2,
+        "stageObjectType": 0,
+        "stageType": 2,
+        "starGetConditionId1": 18020141,
+        "starGetConditionId2": 18020142,
+        "starGetConditionId3": 18020143,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      }
+    ],
+    "ywp_mst_stage_condition": [
+      {
+        "conditionId": 18020011,
+        "conditionType": 19,
+        "conditionVal1": 0,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Clear the Stage",
+        "openStageIdList": "",
+        "responseTableInfo": "18020011|19|Clear the Stage|0|0|0"
+      },
+      {
+        "conditionId": 18020012,
+        "conditionType": 1,
+        "conditionVal1": 40000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 40000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "18020012|1|Score 40000 Points or More|40000|0|0"
+      },
+      {
+        "conditionId": 18020013,
+        "conditionType": 10,
+        "conditionVal1": 10,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Link 10 or More Wib Wobs",
+        "openStageIdList": "",
+        "responseTableInfo": "18020013|10|Link 10 or More Wib Wobs|10|0|0"
+      },
+      {
+        "conditionId": 18020021,
+        "conditionType": 19,
+        "conditionVal1": 0,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Clear the Stage",
+        "openStageIdList": "",
+        "responseTableInfo": "18020021|19|Clear the Stage|0|0|0"
+      },
+      {
+        "conditionId": 18020022,
+        "conditionType": 1,
+        "conditionVal1": 47000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 47000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "18020022|1|Score 47000 Points or More|47000|0|0"
+      },
+      {
+        "conditionId": 18020023,
+        "conditionType": 10,
+        "conditionVal1": 10,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Link 10 or More Wib Wobs",
+        "openStageIdList": "",
+        "responseTableInfo": "18020023|10|Link 10 or More Wib Wobs|10|0|0"
+      },
+      {
+        "conditionId": 18020031,
+        "conditionType": 19,
+        "conditionVal1": 0,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Clear the Stage",
+        "openStageIdList": "",
+        "responseTableInfo": "18020031|19|Clear the Stage|0|0|0"
+      },
+      {
+        "conditionId": 18020032,
+        "conditionType": 1,
+        "conditionVal1": 54000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 54000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "18020032|1|Score 54000 Points or More|54000|0|0"
+      },
+      {
+        "conditionId": 18020033,
+        "conditionType": 10,
+        "conditionVal1": 10,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Link 10 or More Wib Wobs",
+        "openStageIdList": "",
+        "responseTableInfo": "18020033|10|Link 10 or More Wib Wobs|10|0|0"
+      },
+      {
+        "conditionId": 18020041,
+        "conditionType": 19,
+        "conditionVal1": 0,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Clear the Stage",
+        "openStageIdList": "",
+        "responseTableInfo": "18020041|19|Clear the Stage|0|0|0"
+      },
+      {
+        "conditionId": 18020042,
+        "conditionType": 1,
+        "conditionVal1": 61000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 61000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "18020042|1|Score 61000 Points or More|61000|0|0"
+      },
+      {
+        "conditionId": 18020043,
+        "conditionType": 10,
+        "conditionVal1": 11,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Link 11 or More Wib Wobs",
+        "openStageIdList": "",
+        "responseTableInfo": "18020043|10|Link 11 or More Wib Wobs|11|0|0"
+      },
+      {
+        "conditionId": 18020051,
+        "conditionType": 19,
+        "conditionVal1": 0,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Clear the Stage",
+        "openStageIdList": "",
+        "responseTableInfo": "18020051|19|Clear the Stage|0|0|0"
+      },
+      {
+        "conditionId": 18020052,
+        "conditionType": 1,
+        "conditionVal1": 68000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 68000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "18020052|1|Score 68000 Points or More|68000|0|0"
+      },
+      {
+        "conditionId": 18020053,
+        "conditionType": 10,
+        "conditionVal1": 11,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Link 11 or More Wib Wobs",
+        "openStageIdList": "",
+        "responseTableInfo": "18020053|10|Link 11 or More Wib Wobs|11|0|0"
+      },
+      {
+        "conditionId": 18020054,
+        "conditionType": 10,
+        "conditionVal1": 15,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Link 15 or More Wib Wobs",
+        "openStageIdList": "Secret — Archives médicales",
+        "responseTableInfo": "18020054|10|Link 15 or More Wib Wobs|15|0|0"
+      },
+      {
+        "conditionId": 18020061,
+        "conditionType": 19,
+        "conditionVal1": 0,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Clear the Stage",
+        "openStageIdList": "",
+        "responseTableInfo": "18020061|19|Clear the Stage|0|0|0"
+      },
+      {
+        "conditionId": 18020062,
+        "conditionType": 1,
+        "conditionVal1": 75000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 75000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "18020062|1|Score 75000 Points or More|75000|0|0"
+      },
+      {
+        "conditionId": 18020063,
+        "conditionType": 10,
+        "conditionVal1": 11,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Link 11 or More Wib Wobs",
+        "openStageIdList": "",
+        "responseTableInfo": "18020063|10|Link 11 or More Wib Wobs|11|0|0"
+      },
+      {
+        "conditionId": 18020071,
+        "conditionType": 19,
+        "conditionVal1": 0,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Clear the Stage",
+        "openStageIdList": "",
+        "responseTableInfo": "18020071|19|Clear the Stage|0|0|0"
+      },
+      {
+        "conditionId": 18020072,
+        "conditionType": 1,
+        "conditionVal1": 82000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 82000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "18020072|1|Score 82000 Points or More|82000|0|0"
+      },
+      {
+        "conditionId": 18020073,
+        "conditionType": 10,
+        "conditionVal1": 12,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Link 12 or More Wib Wobs",
+        "openStageIdList": "",
+        "responseTableInfo": "18020073|10|Link 12 or More Wib Wobs|12|0|0"
+      },
+      {
+        "conditionId": 18020081,
+        "conditionType": 19,
+        "conditionVal1": 0,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Clear the Stage",
+        "openStageIdList": "",
+        "responseTableInfo": "18020081|19|Clear the Stage|0|0|0"
+      },
+      {
+        "conditionId": 18020082,
+        "conditionType": 1,
+        "conditionVal1": 89000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 89000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "18020082|1|Score 89000 Points or More|89000|0|0"
+      },
+      {
+        "conditionId": 18020083,
+        "conditionType": 10,
+        "conditionVal1": 12,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Link 12 or More Wib Wobs",
+        "openStageIdList": "",
+        "responseTableInfo": "18020083|10|Link 12 or More Wib Wobs|12|0|0"
+      },
+      {
+        "conditionId": 18020091,
+        "conditionType": 19,
+        "conditionVal1": 0,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Clear the Stage",
+        "openStageIdList": "",
+        "responseTableInfo": "18020091|19|Clear the Stage|0|0|0"
+      },
+      {
+        "conditionId": 18020092,
+        "conditionType": 1,
+        "conditionVal1": 96000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 96000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "18020092|1|Score 96000 Points or More|96000|0|0"
+      },
+      {
+        "conditionId": 18020093,
+        "conditionType": 10,
+        "conditionVal1": 12,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Link 12 or More Wib Wobs",
+        "openStageIdList": "",
+        "responseTableInfo": "18020093|10|Link 12 or More Wib Wobs|12|0|0"
+      },
+      {
+        "conditionId": 18020094,
+        "conditionType": 11,
+        "conditionVal1": 20,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Get a Wib Wob to Size 20 or Bigger",
+        "openStageIdList": "Secret — Réserve condamnée",
+        "responseTableInfo": "18020094|11|Get a Wib Wob to Size 20 or Bigger|20|0|0"
+      },
+      {
+        "conditionId": 18020101,
+        "conditionType": 19,
+        "conditionVal1": 0,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Clear the Stage",
+        "openStageIdList": "",
+        "responseTableInfo": "18020101|19|Clear the Stage|0|0|0"
+      },
+      {
+        "conditionId": 18020102,
+        "conditionType": 1,
+        "conditionVal1": 103000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 103000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "18020102|1|Score 103000 Points or More|103000|0|0"
+      },
+      {
+        "conditionId": 18020103,
+        "conditionType": 10,
+        "conditionVal1": 13,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Link 13 or More Wib Wobs",
+        "openStageIdList": "",
+        "responseTableInfo": "18020103|10|Link 13 or More Wib Wobs|13|0|0"
+      },
+      {
+        "conditionId": 18020111,
+        "conditionType": 19,
+        "conditionVal1": 0,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Clear the Stage",
+        "openStageIdList": "",
+        "responseTableInfo": "18020111|19|Clear the Stage|0|0|0"
+      },
+      {
+        "conditionId": 18020112,
+        "conditionType": 1,
+        "conditionVal1": 110000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 110000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "18020112|1|Score 110000 Points or More|110000|0|0"
+      },
+      {
+        "conditionId": 18020113,
+        "conditionType": 10,
+        "conditionVal1": 13,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Link 13 or More Wib Wobs",
+        "openStageIdList": "",
+        "responseTableInfo": "18020113|10|Link 13 or More Wib Wobs|13|0|0"
+      },
+      {
+        "conditionId": 18020121,
+        "conditionType": 19,
+        "conditionVal1": 0,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Clear the Stage",
+        "openStageIdList": "",
+        "responseTableInfo": "18020121|19|Clear the Stage|0|0|0"
+      },
+      {
+        "conditionId": 18020122,
+        "conditionType": 1,
+        "conditionVal1": 117000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 117000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "18020122|1|Score 117000 Points or More|117000|0|0"
+      },
+      {
+        "conditionId": 18020123,
+        "conditionType": 10,
+        "conditionVal1": 13,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Link 13 or More Wib Wobs",
+        "openStageIdList": "",
+        "responseTableInfo": "18020123|10|Link 13 or More Wib Wobs|13|0|0"
+      },
+      {
+        "conditionId": 18020131,
+        "conditionType": 1,
+        "conditionVal1": 50000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 50000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "18020131|1|Score 50000 Points or More|50000|0|0"
+      },
+      {
+        "conditionId": 18020132,
+        "conditionType": 10,
+        "conditionVal1": 10,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Link 10 or More Wib Wobs",
+        "openStageIdList": "",
+        "responseTableInfo": "18020132|10|Link 10 or More Wib Wobs|10|0|0"
+      },
+      {
+        "conditionId": 18020133,
+        "conditionType": 8,
+        "conditionVal1": 0,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Finish With a Soultimate Move",
+        "openStageIdList": "",
+        "responseTableInfo": "18020133|8|Finish With a Soultimate Move|0|0|0"
+      },
+      {
+        "conditionId": 18020141,
+        "conditionType": 1,
+        "conditionVal1": 50000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 50000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "18020141|1|Score 50000 Points or More|50000|0|0"
+      },
+      {
+        "conditionId": 18020142,
+        "conditionType": 10,
+        "conditionVal1": 10,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Link 10 or More Wib Wobs",
+        "openStageIdList": "",
+        "responseTableInfo": "18020142|10|Link 10 or More Wib Wobs|10|0|0"
+      },
+      {
+        "conditionId": 18020143,
+        "conditionType": 8,
+        "conditionVal1": 0,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Finish With a Soultimate Move",
+        "openStageIdList": "",
+        "responseTableInfo": "18020143|8|Finish With a Soultimate Move|0|0|0"
+      }
+    ]
+  },
+  "tables": {
+    "ywp_mst_youkai_enemy_set": [
+      "18020010|180200101|0|0",
+      "18020020|180200201|0|0",
+      "18020030|180200301|0|0",
+      "18020040|180200401|0|0",
+      "18020050|180200501|0|0",
+      "18020060|180200601|0|0",
+      "18020070|180200701|0|0",
+      "18020080|180200801|0|0",
+      "18020090|180200901|0|0",
+      "18020100|180201001|0|0",
+      "18020110|180201101|0|0",
+      "18020120|180201201|0|0",
+      "18020130|180201301|0|0",
+      "18020140|180201401|0|0"
+    ],
+    "ywp_mst_youkai_enemy_param": [
+      "180200101|2186000|2500|110|5|0|0|5000|0|0",
+      "180200201|2198010|3150|128|5|0|0|5030|0|0",
+      "180200301|2131020|3800|146|5|0|0|3333|0|0",
+      "180200401|2194010|4450|164|5|0|0|4380|0|0",
+      "180200501|2186000|5100|182|5|0|0|5000|0|0",
+      "180200601|2124000|5750|200|5|0|0|3330|0|0",
+      "180200701|2130010|6400|218|5|0|0|3333|0|0",
+      "180200801|2160020|7050|236|5|0|0|0|0|0",
+      "180200901|2196000|7700|254|5|0|0|8800|0|0",
+      "180201001|2284000|8350|272|5|0|0|5000|0|0",
+      "180201101|2160020|9000|290|5|0|0|0|0|0",
+      "180201201|1161000|22000|420|7|0|0|10000|0|0",
+      "180201301|2125010|11000|270|6|0|0|10000|0|0",
+      "180201401|2196000|11000|270|6|0|0|8800|0|0"
+    ],
+    "ywp_mst_version_resource": [
+      "80020|map_m_802.ez|map/|2051384944|1|4.0.6",
+      "80021|map_n_802.ez|map/|2051384944|1|4.0.6",
+      "80022|map_image_n802.png|image/map/|2051384944|1|4.0.6",
+      "80023|map_text_n802.png|image/map/|2051384944|1|4.0.6"
+    ]
+  },
+  "stageData": {
+    "1802001": {
+      "enemy": [
+        {
+          "id": 180200101,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 2
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 0,
+          "itemType": 3,
+          "itemCnt": 100
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        -1
+      ],
+      "locked_stage": []
+    },
+    "1802002": {
+      "enemy": [
+        {
+          "id": 180200201,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 0
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 0,
+          "itemType": 3,
+          "itemCnt": 120
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        -1
+      ],
+      "locked_stage": []
+    },
+    "1802003": {
+      "enemy": [
+        {
+          "id": 180200301,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 0
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 0,
+          "itemType": 3,
+          "itemCnt": 140
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        -1
+      ],
+      "locked_stage": []
+    },
+    "1802004": {
+      "enemy": [
+        {
+          "id": 180200401,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 2
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 0,
+          "itemType": 3,
+          "itemCnt": 160
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        -1
+      ],
+      "locked_stage": []
+    },
+    "1802005": {
+      "enemy": [
+        {
+          "id": 180200501,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 2
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 0,
+          "itemType": 3,
+          "itemCnt": 180
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        -1
+      ],
+      "locked_stage": [
+        {
+          "stageId": 1802013,
+          "originStageId": 1802005,
+          "title": "Secret — Archives médicales",
+          "conditionType": 10,
+          "description": "Link 15 or More Wib Wobs"
+        }
+      ]
+    },
+    "1802006": {
+      "enemy": [
+        {
+          "id": 180200601,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 2
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 0,
+          "itemType": 3,
+          "itemCnt": 200
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        -1
+      ],
+      "locked_stage": []
+    },
+    "1802007": {
+      "enemy": [
+        {
+          "id": 180200701,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 2
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 0,
+          "itemType": 3,
+          "itemCnt": 220
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        -1
+      ],
+      "locked_stage": []
+    },
+    "1802008": {
+      "enemy": [
+        {
+          "id": 180200801,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 2
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 0,
+          "itemType": 3,
+          "itemCnt": 240
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        -1
+      ],
+      "locked_stage": []
+    },
+    "1802009": {
+      "enemy": [
+        {
+          "id": 180200901,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 2
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 0,
+          "itemType": 3,
+          "itemCnt": 260
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        -1
+      ],
+      "locked_stage": [
+        {
+          "stageId": 1802014,
+          "originStageId": 1802009,
+          "title": "Secret — Réserve condamnée",
+          "conditionType": 11,
+          "description": "Get a Wib Wob to Size 20 or Bigger"
+        }
+      ]
+    },
+    "1802010": {
+      "enemy": [
+        {
+          "id": 180201001,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 2
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 0,
+          "itemType": 3,
+          "itemCnt": 280
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        -1
+      ],
+      "locked_stage": []
+    },
+    "1802011": {
+      "enemy": [
+        {
+          "id": 180201101,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 2
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 0,
+          "itemType": 3,
+          "itemCnt": 300
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        -1
+      ],
+      "locked_stage": []
+    },
+    "1802012": {
+      "enemy": [
+        {
+          "id": 180201201,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 0
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 0,
+          "itemType": 3,
+          "itemCnt": 320
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        -1
+      ],
+      "locked_stage": []
+    },
+    "1802013": {
+      "enemy": [
+        {
+          "id": 180201301,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 2
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 0,
+          "itemType": 3,
+          "itemCnt": 350
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        -1
+      ],
+      "locked_stage": []
+    },
+    "1802014": {
+      "enemy": [
+        {
+          "id": 180201401,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 2
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 0,
+          "itemType": 3,
+          "itemCnt": 350
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        -1
+      ],
+      "locked_stage": []
+    }
+  },
+  "files": [
+    {
+      "path": "dataDownload/4.0.6/2051384944/map_m_802.ez",
+      "sha256": "2f47e204176bcb917c2fedc318ac6ae8e3e9acc6b6624cd5d947d66c7c28e41e"
+    },
+    {
+      "path": "dataDownload/4.0.6/2051384944/map_n_802.ez",
+      "sha256": "2f35c563b77e83cb70ae050f588f1dd4e3274adca6106b7034f452aea6b50eda"
+    },
+    {
+      "path": "dataDownload/4.0.6/2051384944/map_image_n802.png",
+      "sha256": "fd3e1d29b4795d5b2bfc55d97638d30e08a810b4aa173b2297c9970b0c560033"
+    },
+    {
+      "path": "dataDownload/4.0.6/2051384944/map_text_n802.png",
+      "sha256": "f5c089bdde75fa8d5e2e6861ac15cd1709d05eeba838727ad861bd08f2fc6110"
+    }
+  ]
+}

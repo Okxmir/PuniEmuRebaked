@@ -1,0 +1,655 @@
+{
+  "schema": 1,
+  "layoutVersion": 2,
+  "format": "portrait",
+  "projectId": "orcanos-m-lair-3011",
+  "name": "Orcanos M Lair",
+  "mapId": 3011,
+  "version": 2026101302,
+  "enabled": true,
+  "unlockStageId": 0,
+  "firstStageId": 3011001,
+  "stageKeys": {
+    "1": 3011001,
+    "2": 3011002,
+    "3": 3011003,
+    "4": 3011004,
+    "5": 3011005,
+    "6": 3011006
+  },
+  "resourcePackageVersion": "4.0.7",
+  "arrays": {
+    "ywp_mst_map": [
+      {
+        "attributeBitNum": 0,
+        "backGroundName": "map_m_911.ez",
+        "bgmName": "ywp_bgm_map_terror_footsteps.m4a",
+        "cameraName": "test",
+        "closeDt": "",
+        "dayOfWeek": "1111111",
+        "description": "Six no-continue challenges. Clear the first five to face Orcanos M.",
+        "difficulty": 0,
+        "eventId": 4,
+        "extraMapId": 0,
+        "mapId": 3011,
+        "mapName": "Orcanos M Lair",
+        "mapSubType": 3,
+        "mapType": 3,
+        "miniBackGroundName": "map_image_n911.png",
+        "needFriendPoint": 0,
+        "needYmoney": 0,
+        "needYoukaiId": 0,
+        "needYoukaiLevel": 0,
+        "nextMapId": 0,
+        "openDt": "",
+        "reverseMapId": 0,
+        "reverseMapViewInfo": "1",
+        "routeName": "map_n_911.ez",
+        "screenEffectType": 1,
+        "sort": 11,
+        "tagName": "map_text_n911.png",
+        "textUnlock": ""
+      }
+    ],
+    "ywp_mst_stage": [
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t101b01_oni.png",
+        "bgmFileName": "",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 1,
+        "deckForbidFlags": "01011011111",
+        "enemySetId": 30110010,
+        "firstStageFlg": 1,
+        "hideStageRelationCode": "",
+        "mapId": 3011,
+        "nextStageRelationCode": "",
+        "recommendLevel": 60,
+        "stageId": 3011001,
+        "stageName": "M-1",
+        "stageNo": 1,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 30110011,
+        "starGetConditionId2": 30110012,
+        "starGetConditionId3": 30110013,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t101b01_oni.png",
+        "bgmFileName": "",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 1,
+        "deckForbidFlags": "11101110101",
+        "enemySetId": 30110020,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "",
+        "mapId": 3011,
+        "nextStageRelationCode": "",
+        "recommendLevel": 60,
+        "stageId": 3011002,
+        "stageName": "M-2",
+        "stageNo": 2,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 30110021,
+        "starGetConditionId2": 30110022,
+        "starGetConditionId3": 30110023,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t101b01_oni.png",
+        "bgmFileName": "",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 1,
+        "deckForbidFlags": "10110101111",
+        "enemySetId": 30110030,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "",
+        "mapId": 3011,
+        "nextStageRelationCode": "",
+        "recommendLevel": 60,
+        "stageId": 3011003,
+        "stageName": "M-3",
+        "stageNo": 3,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 30110031,
+        "starGetConditionId2": 30110032,
+        "starGetConditionId3": 30110033,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t101b01_oni.png",
+        "bgmFileName": "",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 1,
+        "deckForbidFlags": "00101111111",
+        "enemySetId": 30110040,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "",
+        "mapId": 3011,
+        "nextStageRelationCode": "",
+        "recommendLevel": 60,
+        "stageId": 3011004,
+        "stageName": "M-4",
+        "stageNo": 4,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 30110041,
+        "starGetConditionId2": 30110042,
+        "starGetConditionId3": 30110043,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t101b01_oni.png",
+        "bgmFileName": "",
+        "bossFlg": 0,
+        "clearSec": 0,
+        "continueDisableFlg": 1,
+        "deckForbidFlags": "11111001101",
+        "enemySetId": 30110050,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "",
+        "mapId": 3011,
+        "nextStageRelationCode": "",
+        "recommendLevel": 60,
+        "stageId": 3011005,
+        "stageName": "M-5",
+        "stageNo": 5,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 30110051,
+        "starGetConditionId2": 30110052,
+        "starGetConditionId3": 30110053,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      },
+      {
+        "backGroundAnimeFlg": 0,
+        "backGroundAnimeName": "",
+        "backGroundName": "pz_bg_t101b01_oni.png",
+        "bgmFileName": "",
+        "bossFlg": 1,
+        "clearSec": 0,
+        "continueDisableFlg": 1,
+        "deckForbidFlags": "",
+        "enemySetId": 30110060,
+        "firstStageFlg": 0,
+        "hideStageRelationCode": "",
+        "mapId": 3011,
+        "nextStageRelationCode": "",
+        "recommendLevel": 60,
+        "stageId": 3011006,
+        "stageName": "M-6",
+        "stageNo": 6,
+        "stageObjectType": 0,
+        "stageType": 1,
+        "starGetConditionId1": 30110061,
+        "starGetConditionId2": 30110062,
+        "starGetConditionId3": 30110063,
+        "storeReviewFlg": 0,
+        "useActionId": 0,
+        "useActionPoint": 1,
+        "useActionType": 0
+      }
+    ],
+    "ywp_mst_stage_condition": [
+      {
+        "conditionId": 30110011,
+        "conditionType": 1,
+        "conditionVal1": 500000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 500000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "30110011|1|Score 500000 Points or More|500000|0|0"
+      },
+      {
+        "conditionId": 30110012,
+        "conditionType": 1,
+        "conditionVal1": 750000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 750000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "30110012|1|Score 750000 Points or More|750000|0|0"
+      },
+      {
+        "conditionId": 30110013,
+        "conditionType": 1,
+        "conditionVal1": 1000000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 1000000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "30110013|1|Score 1000000 Points or More|1000000|0|0"
+      },
+      {
+        "conditionId": 30110021,
+        "conditionType": 1,
+        "conditionVal1": 750000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 750000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "30110021|1|Score 750000 Points or More|750000|0|0"
+      },
+      {
+        "conditionId": 30110022,
+        "conditionType": 1,
+        "conditionVal1": 1000000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 1000000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "30110022|1|Score 1000000 Points or More|1000000|0|0"
+      },
+      {
+        "conditionId": 30110023,
+        "conditionType": 1,
+        "conditionVal1": 1250000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 1250000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "30110023|1|Score 1250000 Points or More|1250000|0|0"
+      },
+      {
+        "conditionId": 30110031,
+        "conditionType": 1,
+        "conditionVal1": 1000000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 1000000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "30110031|1|Score 1000000 Points or More|1000000|0|0"
+      },
+      {
+        "conditionId": 30110032,
+        "conditionType": 1,
+        "conditionVal1": 1250000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 1250000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "30110032|1|Score 1250000 Points or More|1250000|0|0"
+      },
+      {
+        "conditionId": 30110033,
+        "conditionType": 1,
+        "conditionVal1": 1500000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 1500000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "30110033|1|Score 1500000 Points or More|1500000|0|0"
+      },
+      {
+        "conditionId": 30110041,
+        "conditionType": 1,
+        "conditionVal1": 1250000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 1250000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "30110041|1|Score 1250000 Points or More|1250000|0|0"
+      },
+      {
+        "conditionId": 30110042,
+        "conditionType": 1,
+        "conditionVal1": 1500000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 1500000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "30110042|1|Score 1500000 Points or More|1500000|0|0"
+      },
+      {
+        "conditionId": 30110043,
+        "conditionType": 1,
+        "conditionVal1": 1750000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 1750000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "30110043|1|Score 1750000 Points or More|1750000|0|0"
+      },
+      {
+        "conditionId": 30110051,
+        "conditionType": 1,
+        "conditionVal1": 1500000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 1500000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "30110051|1|Score 1500000 Points or More|1500000|0|0"
+      },
+      {
+        "conditionId": 30110052,
+        "conditionType": 1,
+        "conditionVal1": 1750000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 1750000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "30110052|1|Score 1750000 Points or More|1750000|0|0"
+      },
+      {
+        "conditionId": 30110053,
+        "conditionType": 1,
+        "conditionVal1": 2000000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 2000000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "30110053|1|Score 2000000 Points or More|2000000|0|0"
+      },
+      {
+        "conditionId": 30110061,
+        "conditionType": 1,
+        "conditionVal1": 2000000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Score 2000000 Points or More",
+        "openStageIdList": "",
+        "responseTableInfo": "30110061|1|Score 2000000 Points or More|2000000|0|0"
+      },
+      {
+        "conditionId": 30110062,
+        "conditionType": 6,
+        "conditionVal1": 2456000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Finish With Komasan Blaster’s Soultimate",
+        "openStageIdList": "",
+        "responseTableInfo": "30110062|6|Finish With Komasan Blaster’s Soultimate|2456000|0|0"
+      },
+      {
+        "conditionId": 30110063,
+        "conditionType": 6,
+        "conditionVal1": 2455000,
+        "conditionVal2": 0,
+        "conditionVal3": 0,
+        "description": "Finish With Jibanyan Blaster’s Soultimate",
+        "openStageIdList": "",
+        "responseTableInfo": "30110063|6|Finish With Jibanyan Blaster’s Soultimate|2455000|0|0"
+      }
+    ]
+  },
+  "tables": {
+    "ywp_mst_youkai_enemy_set": [
+      "30110010|301100101|301100102|0",
+      "30110020|301100202|301100201|301100203",
+      "30110030|301100301|0|0",
+      "30110040|301100401|0|0",
+      "30110050|301100501|0|0",
+      "30110060|301100601|0|0"
+    ],
+    "ywp_mst_youkai_enemy_param": [
+      "301100101|2186010|32500|360|6|0|0|3333|0|0",
+      "301100102|2186000|27500|320|5|0|0|5000|0|0",
+      "301100201|2207020|35000|275|6|0|0|10000|0|0",
+      "301100202|2207000|22500|225|5|0|0|10000|0|0",
+      "301100203|2207010|22500|225|4|0|0|10000|0|0",
+      "301100301|2360000|60000|500|5|0|0|10000|0|0",
+      "301100401|2361000|65000|525|5|0|0|10000|0|0",
+      "301100501|2362000|76767|550|5|0|0|10000|0|0",
+      "301100601|9000154|100000|1100|6|0|0|10000|0|0"
+    ],
+    "ywp_mst_version_resource": [
+      "95143|map_m_911.ez|map/|2026101109|1|4.0.7",
+      "95144|map_n_911.ez|map/|2026101302|1|4.0.7",
+      "95145|map_text_n911.png|image/map/|2026101110|1|4.0.7",
+      "95146|map_image_n911.png|image/map/|2026101109|1|4.0.7",
+      "95133|map_e_905.ez|map/|2026101301|1|4.0.7"
+    ]
+  },
+  "stageData": {
+    "3011001": {
+      "enemy": [
+        {
+          "id": 301100101,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 0,
+          "befriendDisabled": true
+        },
+        {
+          "id": 301100102,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 0,
+          "befriendDisabled": true
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 0,
+          "itemType": 3,
+          "itemCnt": 4500
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        0
+      ],
+      "locked_stage": [],
+      "mapYoukaiId": 2186010,
+      "allowedTribes": [
+        6,
+        1,
+        3
+      ]
+    },
+    "3011002": {
+      "enemy": [
+        {
+          "id": 301100201,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 0,
+          "befriendDisabled": true
+        },
+        {
+          "id": 301100202,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 0,
+          "befriendDisabled": true
+        },
+        {
+          "id": 301100203,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 0,
+          "befriendDisabled": true
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 20703,
+          "itemType": 1,
+          "itemCnt": 1
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        0
+      ],
+      "locked_stage": [],
+      "mapYoukaiId": 2207000,
+      "allowedTribes": [
+        4,
+        8,
+        10
+      ]
+    },
+    "3011003": {
+      "enemy": [
+        {
+          "id": 301100301,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 0,
+          "befriendDisabled": true
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 90055,
+          "itemType": 1,
+          "itemCnt": 1
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        0
+      ],
+      "locked_stage": [],
+      "mapYoukaiId": 2360000,
+      "allowedTribes": [
+        2,
+        5,
+        7
+      ]
+    },
+    "3011004": {
+      "enemy": [
+        {
+          "id": 301100401,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 0,
+          "befriendDisabled": true
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 0,
+          "itemType": 3,
+          "itemCnt": 4500
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        0
+      ],
+      "locked_stage": [],
+      "mapYoukaiId": 2361000,
+      "allowedTribes": [
+        2,
+        1,
+        4
+      ]
+    },
+    "3011005": {
+      "enemy": [
+        {
+          "id": 301100501,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 0,
+          "befriendDisabled": true
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 90055,
+          "itemType": 1,
+          "itemCnt": 1
+        }
+      ],
+      "item_drops": [],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        0
+      ],
+      "locked_stage": [],
+      "mapYoukaiId": 2362000,
+      "allowedTribes": [
+        7,
+        6,
+        10
+      ]
+    },
+    "3011006": {
+      "enemy": [
+        {
+          "id": 301100601,
+          "defBefriends": 0,
+          "repeatBefriendRatePercent": 0,
+          "baseBefriendRatePercent": 1
+        }
+      ],
+      "menufunc_edit": [],
+      "first_reward": [
+        {
+          "itemId": 55002,
+          "itemType": 1,
+          "itemCnt": 1
+        }
+      ],
+      "item_drops": [
+        {
+          "itemId": 90054,
+          "itemType": 1,
+          "itemCnt": 1,
+          "ratePercent": 8
+        }
+      ],
+      "tutorial_edit": {
+        "requests": null,
+        "response": null
+      },
+      "altUnlock": [
+        0
+      ],
+      "locked_stage": [],
+      "mapYoukaiId": 9000154
+    }
+  }
+}

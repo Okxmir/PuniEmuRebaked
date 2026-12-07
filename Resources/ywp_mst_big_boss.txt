@@ -1,0 +1,1 @@
+[{"generalStringParam1":"","bigBossEffectId":1,"generalStringParam3":"","generalStringParam2":"","hpEnableFlg":0,"bigBossId":1,"generalIntParam2":0,"generalIntParam3":0,"generalIntParam1":0,"youkaiId":2155010,"bigBossDesc":"Goldenyan","idx":0}]

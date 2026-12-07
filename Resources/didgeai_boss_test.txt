@@ -1,0 +1,30 @@
+{
+  "id": 1497000,
+  "stageId": 1017008,
+  "resourceVersion": "2026091104",
+  "resources": [
+    "91000|1497000.ez|youkai/|2026091104|1|4.0.6",
+    "91001|bl_1497000.png|youkai/|2026091104|1|4.0.6",
+    "91002|bl_1497000_o.png|youkai/|2026091104|1|4.0.6"
+  ],
+  "files": [
+    {
+      "path": "dataDownload/4.0.6/2026091104/1497000.ez",
+      "sha256": "9bdcf975038c3ad76fdf8ad5970a198ea571f1fd3e80e71220c10b2cb6f45a4a"
+    },
+    {
+      "path": "dataDownload/4.0.6/2026091104/bl_1497000.png",
+      "sha256": "26c5034a74bbe11d84d910fbcf2abff94a8cbe745d2a635461bb6f7f7bac6310"
+    },
+    {
+      "path": "dataDownload/4.0.6/2026091104/bl_1497000_o.png",
+      "sha256": "ab741fdd5f2c70a0d97f41f4f3feb8d021286670adb34367b6bca5023f059cc5"
+    }
+  ],
+  "status": "stock-client-generic-whirlwind",
+  "windGimmickId": 14970001,
+  "windRate": 30,
+  "modelScale": 3.5,
+  "chestsInteractive": false,
+  "apkModified": false
+}

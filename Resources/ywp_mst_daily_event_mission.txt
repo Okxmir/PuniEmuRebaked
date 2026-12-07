@@ -1,0 +1,1 @@
+﻿{"tableData":"201001|2|Today's Mission ①|Score <R>50,000</R> or more.|||2|0|0|0|0|11002|0|0|0|500y|3|0|500|0*201002|2|Today's Mission ②|Perform <R>15</R> or more Soultimate Moves.|||2|0|0|0|0|11003|0|0|0|500y|3|0|500|1*201003|2|Today's Mission ③|Pop <R>1,500</R> or more Wib Wob.|||2|0|0|0|0|11001|0|0|0|500y|3|0|500|2","version":0}

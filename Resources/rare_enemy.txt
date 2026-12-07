@@ -1,0 +1,246 @@
+[
+    {
+        "EnemyID": 901600103,
+        "Rate": 10,
+        "Scope": "MapsWide",
+        "Params": [1016]
+    },
+    {
+        "EnemyID" : 900502203,
+        "Rate" : 5,
+        "Scope" : "MapsWide",
+        "Params": [
+            1001,
+            1002,
+            1003,
+            1004,
+            1005,
+            1006,
+            1007,
+            1008,
+            1009
+        ]
+    },
+    {
+        "EnemyID": 980700101,
+        "Rate" : 30,
+        "Scope": "MapsWide",
+        "Params": [
+            7001
+        ],
+        "ExceptionParams": [
+            7001001
+        ]
+    },
+    {
+        "EnemyID" : 900101102,
+        "Rate" : 10,
+        "Scope" : "StagesWide",
+        "Params": [
+            1001011
+        ]
+    },
+    {
+        "EnemyID" : 510000101,
+        "Rate" : 10,
+        "Scope" : "StagesWide",
+        "Params": [
+            1002008,
+            1002018
+        ]
+    },
+    {
+        "EnemyID" : 998141203,
+        "Rate" : 10,
+        "Scope" : "StagesWide",
+        "Params": [
+            1003014,
+            1003017
+        ]
+    },
+    {
+        "EnemyID" : 500000802,
+        "Rate" : 15,
+        "Scope" : "StagesWide",
+        "Params": [
+            1004007,
+            1004022
+        ]
+    },
+    {
+        "EnemyID" : 520001202,
+        "Rate" : 10,
+        "Scope" : "StagesWide",
+        "Params": [
+            1005011,
+            1005024
+        ]
+    },
+    {
+        "EnemyID" : 520001801,
+        "Rate" : 10,
+        "Scope" : "StagesWide",
+        "Params": [
+            1006021,
+            1006023
+        ]
+    },
+    {
+        "EnemyID" : 930600603,
+        "Rate" : 10,
+        "Scope" : "StagesWide",
+        "Params": [
+            1007022
+        ]
+    },
+    {
+        "EnemyID" : 900801903,
+        "Rate" : 10,
+        "Scope" : "StagesWide",
+        "Params": [
+            1008019
+        ]
+    },
+    {
+        "EnemyID" : 901000803,
+        "Rate" : 10,
+        "Scope" : "StagesWide",
+        "Params": [
+            1010008,
+            1010011
+        ]
+    },
+    {
+        "EnemyID" : 901001503,
+        "Rate" : 10,
+        "Scope" : "StagesWide",
+        "Params": [
+            1010015
+        ]
+    },
+    {
+        "EnemyID" : 901101403,
+        "Rate" : 10,
+        "Scope" : "StagesWide",
+        "Params": [
+            1011014
+        ]
+    },
+    {
+        "EnemyID" : 901201903,
+        "Rate" : 10,
+        "Scope" : "StagesWide",
+        "Params": [
+            1012019
+        ]
+    },
+    {
+        "RandomEnemyIDs": [
+            101203203,
+            101203204,
+            101203205
+        ],
+        "Rate" : 5,
+        "Scope" : "MapsWide",
+        "Params": [
+            1009,
+            1010,
+            1012,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023
+        ]
+    },
+    {
+        "RandomEnemyIDs": [
+            101203203,
+            101203204,
+            101203205
+        ],
+        "Rate": 10,
+        "Scope": "MapsWide",
+        "Params": [1011]
+    },
+    {
+        "EnemyID" : 901300102,
+        "Rate" : 5,
+        "Scope" : "MapsWide",
+        "Params": [
+            1013
+        ],
+        "ExceptionParams": [
+            1013024,
+            1013025
+        ],
+        "ExcludeHiddenStages": true
+    },
+    {
+        "EnemyID": 920900103,
+        "Rate": 5,
+        "Scope": "MapsWide",
+        "Params": [
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016
+        ]
+    },
+    {
+        "EnemyID": 500000101,
+        "Rate": 5,
+        "Scope": "MapsWide",
+        "Params": [
+            4001,
+            4002,
+            4003
+        ],
+        "ExcludeHiddenStages": true
+    },
+    {
+        "EnemyID": 510000101,
+        "Rate": 10,
+        "Scope": "StagesWide",
+        "Params": [
+            4001008
+        ]
+    },
+    {
+        "EnemyID": 982002001,
+        "Rate": 10,
+        "Scope": "MapsWide",
+        "Params": [
+            2002
+        ]
+    },
+    {
+        "EnemyID": 982003001,
+        "Rate": 10,
+        "Scope": "MapsWide",
+        "Params": [
+            2003
+        ]
+    },
+    {
+        "EnemyID": 982004001,
+        "Rate": 10,
+        "Scope": "MapsWide",
+        "Params": [
+            2004
+        ]
+    },
+    {
+        "EnemyID": 982005001,
+        "Rate": 5,
+        "Scope": "MapsWide",
+        "Params": [2005],
+        "ExceptionParams": [2005009]
+    }
+]
